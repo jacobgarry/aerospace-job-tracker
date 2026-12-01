@@ -1,25 +1,30 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-11-26 21:59 UTC**
+Generated: **2026-12-01 03:17 UTC**
 
-Matched listings found: **24**  
-New listings since the previous successful run: **4**
+Matched listings found: **38**  
+New listings since the previous successful run: **7**
 
 ## New Matches
 
-- **Boeing — Spacecraft Systems Engineer (Mid-Career), Second shift - Millennium Space Systems**  
-  [Open application](https://jobs.boeing.com/job/el-segundo/spacecraft-systems-engineer-mid-career-second-shift-millennium-space-systems/185/103798678000)
-- **Boeing — Systems Engineer**  
-  [Open application](https://jobs.boeing.com/job/brisbane/systems-engineer/185/103805255808)
-- **L3Harris — Mechanical Engineer Engineering Multiple Locations**  
-  [Open application](https://careers.l3harris.com/en/job/portchester/mechanical-engineer/4832/103826823552)
-- **L3Harris — Safety Systems Engineer Engineering Brighton, England**  
-  [Open application](https://careers.l3harris.com/en/job/brighton/safety-systems-engineer/4832/102544211520)
+- **Boeing — Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)**  
+  [Open application](https://jobs.boeing.com/job/el-segundo/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems/185/103501054688)
+- **Sierra Space — Mechanical Engineer I (Environmental/Propulsion)**  
+  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Middleton-WI/Mechanical-Engineer-I--Environmental-Propulsion-_R26418-1)
+- **Sierra Space — Mechanical Engineer I**  
+  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26426-1)
+- **Sierra Space — Mechanical Engineer I**  
+  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26521-1)
+- **Anduril — 2027 New Grad Optical Engineer**  
+  [Open application](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)
+- **L3Harris — Specialist, Mechanical Engineer Engineering North Amityville, NY**  
+  [Open application](https://careers.l3harris.com/en/job/north-amityville/specialist-mechanical-engineer/4832/104017038112)
+- **Sierra Space — Mission Operations and Controls Engineer/Specialist: Orbital Analyst (Clearance Required)**  
+  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Mission-Operations-and-Controls-Engineer-Specialist--Orbital-Analyst--Clearance-Required-_R26532-2)
 
 ## Sources Needing Attention
 
 - **RTX:** HTTPError while checking `https://careers.rtx.com/global/en/search-results`
-- **Sierra Space:** HTTPError while checking `https://www.sierraspace.com/careers/`
 - **Blue Origin:** HTTPError while checking `https://www.blueorigin.com/careers/search`
 
 ## Notes
