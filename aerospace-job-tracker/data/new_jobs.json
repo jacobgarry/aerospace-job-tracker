@@ -1,79 +1,24 @@
 [
   {
     "company": "Boeing",
-    "title": "Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)",
-    "url": "https://jobs.boeing.com/job/el-segundo/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems/185/103501054688",
+    "title": "Systems Engineer - Systems Administration",
+    "url": "https://jobs.boeing.com/job/huntsville/systems-engineer-systems-administration/185/104134703216",
     "source_url": "https://jobs.boeing.com/search-jobs",
     "posted_date": null,
     "due_date": null,
     "location": null,
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
+    "first_seen": "2026-12-04T08:12:04.428686+00:00",
     "status": "active"
   },
   {
     "company": "L3Harris",
-    "title": "Specialist, Mechanical Engineer Engineering North Amityville, NY",
-    "url": "https://careers.l3harris.com/en/job/north-amityville/specialist-mechanical-engineer/4832/104017038112",
+    "title": "Field Engineer - RF Missile Flight Test Engineering, Services Cape Canaveral, FL",
+    "url": "https://careers.l3harris.com/en/job/cape-canaveral/field-engineer-rf-missile-flight-test/4832/102205536384",
     "source_url": "https://careers.l3harris.com/en/search-jobs",
     "posted_date": null,
     "due_date": null,
     "location": null,
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Sierra Space",
-    "title": "Mechanical Engineer I",
-    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26426-1",
-    "source_url": "https://www.sierraspace.com/careers/",
-    "posted_date": "Posted 6 Days Ago",
-    "due_date": null,
-    "location": "Louisville, CO",
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Sierra Space",
-    "title": "Mechanical Engineer I",
-    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26521-1",
-    "source_url": "https://www.sierraspace.com/careers/",
-    "posted_date": "Posted 8 Days Ago",
-    "due_date": null,
-    "location": "2 Locations",
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Sierra Space",
-    "title": "Mechanical Engineer I (Environmental/Propulsion)",
-    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Middleton-WI/Mechanical-Engineer-I--Environmental-Propulsion-_R26418-1",
-    "source_url": "https://www.sierraspace.com/careers/",
-    "posted_date": "Posted 8 Days Ago",
-    "due_date": null,
-    "location": "2 Locations",
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Sierra Space",
-    "title": "Mission Operations and Controls Engineer/Specialist: Orbital Analyst (Clearance Required)",
-    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Mission-Operations-and-Controls-Engineer-Specialist--Orbital-Analyst--Clearance-Required-_R26532-2",
-    "source_url": "https://www.sierraspace.com/careers/",
-    "posted_date": "Posted 13 Days Ago",
-    "due_date": null,
-    "location": "2 Locations",
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Anduril",
-    "title": "2027 New Grad Optical Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
-    "source_url": "https://www.anduril.com/open-roles/",
-    "posted_date": "2026-11-30T17:47:57-05:00",
-    "due_date": null,
-    "location": "Waltham, Massachusetts, United States",
-    "first_seen": "2026-12-01T03:17:51.150887+00:00",
+    "first_seen": "2026-12-04T08:12:04.428686+00:00",
     "status": "active"
   }
 ]

@@ -1,30 +1,21 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-12-01 03:17 UTC**
+Generated: **2026-12-04 08:12 UTC**
 
-Matched listings found: **38**  
-New listings since the previous successful run: **7**
+Matched listings found: **23**  
+New listings since the previous successful run: **2**
 
 ## New Matches
 
-- **Boeing — Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)**  
-  [Open application](https://jobs.boeing.com/job/el-segundo/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems/185/103501054688)
-- **Sierra Space — Mechanical Engineer I (Environmental/Propulsion)**  
-  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Middleton-WI/Mechanical-Engineer-I--Environmental-Propulsion-_R26418-1)
-- **Sierra Space — Mechanical Engineer I**  
-  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26426-1)
-- **Sierra Space — Mechanical Engineer I**  
-  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Mechanical-Engineer-I_R26521-1)
-- **Anduril — 2027 New Grad Optical Engineer**  
-  [Open application](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)
-- **L3Harris — Specialist, Mechanical Engineer Engineering North Amityville, NY**  
-  [Open application](https://careers.l3harris.com/en/job/north-amityville/specialist-mechanical-engineer/4832/104017038112)
-- **Sierra Space — Mission Operations and Controls Engineer/Specialist: Orbital Analyst (Clearance Required)**  
-  [Open application](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Mission-Operations-and-Controls-Engineer-Specialist--Orbital-Analyst--Clearance-Required-_R26532-2)
+- **Boeing — Systems Engineer - Systems Administration**  
+  [Open application](https://jobs.boeing.com/job/huntsville/systems-engineer-systems-administration/185/104134703216)
+- **L3Harris — Field Engineer - RF Missile Flight Test Engineering, Services Cape Canaveral, FL**  
+  [Open application](https://careers.l3harris.com/en/job/cape-canaveral/field-engineer-rf-missile-flight-test/4832/102205536384)
 
 ## Sources Needing Attention
 
 - **RTX:** HTTPError while checking `https://careers.rtx.com/global/en/search-results`
+- **Sierra Space:** HTTPError while checking `https://www.sierraspace.com/careers/`
 - **Blue Origin:** HTTPError while checking `https://www.blueorigin.com/careers/search`
 
 ## Notes
