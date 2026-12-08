@@ -1,5 +1,31 @@
 [
   {
+    "company": "L3Harris",
+    "due_date": null,
+    "first_seen": "2026-12-04T08:12:04.428686+00:00",
+    "last_seen": "2026-12-04T08:12:04.428686+00:00",
+    "location": null,
+    "posted_date": null,
+    "source_url": "https://careers.l3harris.com/en/search-jobs",
+    "title": "Field Engineer - RF Missile Flight Test Engineering, Services Cape Canaveral, FL",
+    "url": "https://careers.l3harris.com/en/job/cape-canaveral/field-engineer-rf-missile-flight-test/4832/102205536384",
+    "status": "archived",
+    "archived_at": "2026-12-04T08:12:04.428686+00:00"
+  },
+  {
+    "company": "Boeing",
+    "due_date": null,
+    "first_seen": "2026-12-04T08:12:04.428686+00:00",
+    "last_seen": "2026-12-04T08:12:04.428686+00:00",
+    "location": null,
+    "posted_date": null,
+    "source_url": "https://jobs.boeing.com/search-jobs",
+    "title": "Systems Engineer - Systems Administration",
+    "url": "https://jobs.boeing.com/job/huntsville/systems-engineer-systems-administration/185/104134703216",
+    "status": "archived",
+    "archived_at": "2026-12-04T08:12:04.428686+00:00"
+  },
+  {
     "company": "Sierra Space",
     "due_date": null,
     "first_seen": "2026-10-08T19:02:58.783634+00:00",

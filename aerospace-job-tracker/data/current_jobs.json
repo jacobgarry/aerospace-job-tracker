@@ -1,27 +1,5 @@
 [
   {
-    "company": "Boeing",
-    "title": "Systems Engineer - Systems Administration",
-    "url": "https://jobs.boeing.com/job/huntsville/systems-engineer-systems-administration/185/104134703216",
-    "source_url": "https://jobs.boeing.com/search-jobs",
-    "posted_date": null,
-    "due_date": null,
-    "location": null,
-    "first_seen": "2026-12-04T08:12:04.428686+00:00",
-    "status": "active"
-  },
-  {
-    "company": "L3Harris",
-    "title": "Field Engineer - RF Missile Flight Test Engineering, Services Cape Canaveral, FL",
-    "url": "https://careers.l3harris.com/en/job/cape-canaveral/field-engineer-rf-missile-flight-test/4832/102205536384",
-    "source_url": "https://careers.l3harris.com/en/search-jobs",
-    "posted_date": null,
-    "due_date": null,
-    "location": null,
-    "first_seen": "2026-12-04T08:12:04.428686+00:00",
-    "status": "active"
-  },
-  {
     "company": "Anduril",
     "title": "2027 Early Career Flight Test Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246225007?gh_jid=5246225007",
@@ -35,23 +13,23 @@
   {
     "company": "Anduril",
     "title": "2027 Early Career Mechanical Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
-    "source_url": "https://www.anduril.com/open-roles/",
-    "posted_date": "2026-06-11T13:26:52-04:00",
-    "due_date": null,
-    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-    "first_seen": "2026-08-07T02:52:58.657776+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Anduril",
-    "title": "2027 Early Career Mechanical Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007",
     "source_url": "https://www.anduril.com/open-roles/",
     "posted_date": "2026-10-21T08:32:24-04:00",
     "due_date": null,
     "location": "Dublin, Dublin, Ireland",
     "first_seen": "2026-10-26T18:54:25.329492+00:00",
+    "status": "active"
+  },
+  {
+    "company": "Anduril",
+    "title": "2027 Early Career Mechanical Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
+    "source_url": "https://www.anduril.com/open-roles/",
+    "posted_date": "2026-06-11T13:26:52-04:00",
+    "due_date": null,
+    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+    "first_seen": "2026-08-07T02:52:58.657776+00:00",
     "status": "active"
   },
   {
@@ -107,6 +85,17 @@
     "due_date": null,
     "location": "Waltham, Massachusetts, United States",
     "first_seen": "2026-12-01T03:17:51.150887+00:00",
+    "status": "active"
+  },
+  {
+    "company": "Anduril",
+    "title": "Actuation and Fluid Power Systems Engineer, Aircraft",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007",
+    "source_url": "https://www.anduril.com/open-roles/",
+    "posted_date": "2026-12-01T12:42:32-05:00",
+    "due_date": null,
+    "location": "Costa Mesa, California, United States",
+    "first_seen": "2026-12-08T02:40:08.633973+00:00",
     "status": "active"
   },
   {

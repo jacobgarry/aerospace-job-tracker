@@ -1,16 +1,14 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-12-04 08:12 UTC**
+Generated: **2026-12-08 02:40 UTC**
 
-Matched listings found: **23**  
-New listings since the previous successful run: **2**
+Matched listings found: **22**  
+New listings since the previous successful run: **1**
 
 ## New Matches
 
-- **Boeing — Systems Engineer - Systems Administration**  
-  [Open application](https://jobs.boeing.com/job/huntsville/systems-engineer-systems-administration/185/104134703216)
-- **L3Harris — Field Engineer - RF Missile Flight Test Engineering, Services Cape Canaveral, FL**  
-  [Open application](https://careers.l3harris.com/en/job/cape-canaveral/field-engineer-rf-missile-flight-test/4832/102205536384)
+- **Anduril — Actuation and Fluid Power Systems Engineer, Aircraft**  
+  [Open application](https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007)
 
 ## Sources Needing Attention
 
