@@ -1,14 +1,14 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-12-08 02:40 UTC**
+Generated: **2026-12-11 06:14 UTC**
 
-Matched listings found: **22**  
+Matched listings found: **23**  
 New listings since the previous successful run: **1**
 
 ## New Matches
 
-- **Anduril — Actuation and Fluid Power Systems Engineer, Aircraft**  
-  [Open application](https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007)
+- **Boeing — Systems Engineer - Digital Signal Processing (Associate or Mid-level)**  
+  [Open application](https://jobs.boeing.com/job/el-segundo/systems-engineer-digital-signal-processing-associate-or-mid-level/185/103134683136)
 
 ## Sources Needing Attention
 
