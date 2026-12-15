@@ -1,16 +1,5 @@
 [
   {
-    "company": "Boeing",
-    "title": "Systems Engineer - Digital Signal Processing (Associate or Mid-level)",
-    "url": "https://jobs.boeing.com/job/el-segundo/systems-engineer-digital-signal-processing-associate-or-mid-level/185/103134683136",
-    "source_url": "https://jobs.boeing.com/search-jobs",
-    "posted_date": null,
-    "due_date": null,
-    "location": null,
-    "first_seen": "2026-12-11T06:14:49.953620+00:00",
-    "status": "active"
-  },
-  {
     "company": "Anduril",
     "title": "2027 Early Career Flight Test Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246225007?gh_jid=5246225007",
@@ -24,23 +13,23 @@
   {
     "company": "Anduril",
     "title": "2027 Early Career Mechanical Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
-    "source_url": "https://www.anduril.com/open-roles/",
-    "posted_date": "2026-06-11T13:26:52-04:00",
-    "due_date": null,
-    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-    "first_seen": "2026-08-07T02:52:58.657776+00:00",
-    "status": "active"
-  },
-  {
-    "company": "Anduril",
-    "title": "2027 Early Career Mechanical Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007",
     "source_url": "https://www.anduril.com/open-roles/",
     "posted_date": "2026-10-21T08:32:24-04:00",
     "due_date": null,
     "location": "Dublin, Dublin, Ireland",
     "first_seen": "2026-10-26T18:54:25.329492+00:00",
+    "status": "active"
+  },
+  {
+    "company": "Anduril",
+    "title": "2027 Early Career Mechanical Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
+    "source_url": "https://www.anduril.com/open-roles/",
+    "posted_date": "2026-06-11T13:26:52-04:00",
+    "due_date": null,
+    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+    "first_seen": "2026-08-07T02:52:58.657776+00:00",
     "status": "active"
   },
   {
@@ -222,9 +211,9 @@
   {
     "company": "Anduril",
     "title": "Controls Engineer, Manufacturing Automation",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234556007?gh_jid=5234556007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234512007?gh_jid=5234512007",
     "source_url": "https://www.anduril.com/open-roles/",
-    "posted_date": "2026-09-10T13:31:29-04:00",
+    "posted_date": "2026-09-10T13:31:23-04:00",
     "due_date": null,
     "location": "Costa Mesa, California, United States",
     "first_seen": "2026-09-14T18:14:18.444325+00:00",
@@ -233,9 +222,9 @@
   {
     "company": "Anduril",
     "title": "Controls Engineer, Manufacturing Automation",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234512007?gh_jid=5234512007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234556007?gh_jid=5234556007",
     "source_url": "https://www.anduril.com/open-roles/",
-    "posted_date": "2026-09-10T13:31:23-04:00",
+    "posted_date": "2026-09-10T13:31:29-04:00",
     "due_date": null,
     "location": "Costa Mesa, California, United States",
     "first_seen": "2026-09-14T18:14:18.444325+00:00",

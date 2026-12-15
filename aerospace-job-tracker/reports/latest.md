@@ -1,14 +1,13 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-12-11 06:14 UTC**
+Generated: **2026-12-15 10:22 UTC**
 
-Matched listings found: **23**  
-New listings since the previous successful run: **1**
+Matched listings found: **22**  
+New listings since the previous successful run: **0**
 
 ## New Matches
 
-- **Boeing — Systems Engineer - Digital Signal Processing (Associate or Mid-level)**  
-  [Open application](https://jobs.boeing.com/job/el-segundo/systems-engineer-digital-signal-processing-associate-or-mid-level/185/103134683136)
+No new matching links were detected.
 
 ## Sources Needing Attention
 

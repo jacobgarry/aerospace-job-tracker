@@ -1,5 +1,18 @@
 [
   {
+    "company": "Boeing",
+    "due_date": null,
+    "first_seen": "2026-12-11T06:14:49.953620+00:00",
+    "last_seen": "2026-12-11T06:14:49.953620+00:00",
+    "location": null,
+    "posted_date": null,
+    "source_url": "https://jobs.boeing.com/search-jobs",
+    "title": "Systems Engineer - Digital Signal Processing (Associate or Mid-level)",
+    "url": "https://jobs.boeing.com/job/el-segundo/systems-engineer-digital-signal-processing-associate-or-mid-level/185/103134683136",
+    "status": "archived",
+    "archived_at": "2026-12-11T06:14:49.953620+00:00"
+  },
+  {
     "company": "L3Harris",
     "due_date": null,
     "first_seen": "2026-12-04T08:12:04.428686+00:00",
