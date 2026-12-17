@@ -1,13 +1,18 @@
 # Aerospace Job Tracker — Latest Run
 
-Generated: **2026-12-15 10:22 UTC**
+Generated: **2026-12-17 18:07 UTC**
 
-Matched listings found: **22**  
-New listings since the previous successful run: **0**
+Matched listings found: **25**  
+New listings since the previous successful run: **3**
 
 ## New Matches
 
-No new matching links were detected.
+- **L3Harris — Specialist, Instrumentation and Controls Test Integration Engineer Engineering Orange, VA**  
+  [Open application](https://careers.l3harris.com/en/job/orange/specialist-instrumentation-and-controls-test-integration-engineer/4832/104728324384)
+- **L3Harris — Associate, Mechanical Engineer Engineering|New, Grads Rochester, NY**  
+  [Open application](https://careers.l3harris.com/en/job/rochester/associate-mechanical-engineer/4832/99073600784)
+- **L3Harris — Specialist, Solid Propulsion Design Engineer 1 Engineering Huntsville, AL**  
+  [Open application](https://careers.l3harris.com/en/job/huntsville/specialist-solid-propulsion-design-engineer-1/4832/104728323920)
 
 ## Sources Needing Attention
 
